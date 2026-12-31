@@ -1,0 +1,11 @@
+{
+  "versionCode": 15,
+  "versionName": "0.1.15",
+  "apk": "hermes-home-15.apk",
+  "sha256": "17d41a3ea6f6d6d66365075dd6276390a99518f87ca664edb6d4bca843d55657",
+  "size": 10863061,
+  "notes": [
+    "Save replies to Canvas, describe any arrow, keep your chat when you leave it, and find Hermes soul, memory, and safety in Settings"
+  ],
+  "commit": "ef0eeb8aef0076a960460addcee7e1e70e5807e3"
+}
